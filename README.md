@@ -1,5 +1,10 @@
 # random-quote
 
+<p align="center">
+  <img src="docs/screenshot.png" width="48%"/>
+  <img src="docs/screenshot-2.png" width="48%"/>
+</p>
+
 small thing i made one evening. random quote shower with a quote-of-the-day mode.
 
 mix of programming quotes and life quotes, around 30 of them, hardcoded in `quotes.js`. each one has whoever said it attached.
